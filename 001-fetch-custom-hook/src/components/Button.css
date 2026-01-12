@@ -1,0 +1,30 @@
+button {
+    width: 200px;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    &:hover {
+      background-color: #0056b3;
+    }
+  }
+  
+  button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed !important;
+  }
+
+  button:loading {
+    background-color: #0056b3;
+    cursor: wait;
+    &:hover {
+      background-color: #0056b3;
+      cursor: wait;
+    }
+  }
