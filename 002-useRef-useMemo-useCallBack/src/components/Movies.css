@@ -1,0 +1,31 @@
+.moviesGrid {
+  list-style: none;
+  margin: 24px auto;
+  padding: 0 16px;
+  max-width: 1200px; /* ancho máximo del contenedor */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  align-items: start;
+}
+
+.moviesItem {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 640px) {
+  .moviesGrid {
+    gap: 14px;
+    padding: 0 12px;
+  }
+}
+
+@media (min-width: 1201px) {
+  .moviesGrid {
+    max-width: 1400px;
+  }
+}
